@@ -1,5 +1,5 @@
 /* Hält die Web-App offline bereit. Neue Fassungen gelten ab dem nächsten Öffnen. */
-const CACHE = 'pensum-app-b0c265182856', FILES = ["./","manifest.webmanifest","icon-192.png","icon-512.png","icon-maskable.png","apple-touch-icon.png"];
+const CACHE = 'pensum-app-4f1f2df33b56', FILES = ["./","manifest.webmanifest","icon-192.png","icon-512.png","icon-maskable.png","apple-touch-icon.png"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
